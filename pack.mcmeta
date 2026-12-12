@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": "Antarchy Chinese Translation by StarRidge,Based on DimoIer's work",
+		"pack_format": 75,
+        "supported_formats": [9, 75],
+		"min_format": 9,
+        "max_format": 75
+    }
+}
